@@ -1,0 +1,55 @@
+# === Android / IntelliJ / Gradle gitignore ===
+
+# Build files
+/build/
+.gradle/
+local.properties
+
+# IDE settings
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Android specific
+/captures/
+/output.json
+
+# Generated files
+bin/
+gen/
+out/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Keystore files (لو عندك مفتاح توقيع التطبيق)
+*.jks
+*.keystore
+
+# Environment or secret configs
+*.env
+
+# Gradle cache
+.gradle/
+.gradle-cache/
+.gradle-build/
+
+# NDK / CMake
+.externalNativeBuild/
+
+# Crashlytics / Firebase
+fabric.properties
+crashlytics-build.properties
+
+# Misc
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
